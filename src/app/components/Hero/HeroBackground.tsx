@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 import styles from "./Hero.module.css";
 
 export default function HeroBackground() {
@@ -6,12 +8,10 @@ export default function HeroBackground() {
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-0 w-full overflow-hidden bg-[#07132f]"
     >
-      {/* Ambient gradient */}
       <div
         className={`${styles["hero-bg-ambient"]} absolute -inset-[10%] sm:-inset-[15%] lg:-inset-[20%]`}
       />
 
-      {/* Flowing lines */}
       <svg
         viewBox="0 0 1440 680"
         preserveAspectRatio="xMidYMid slice"
@@ -24,7 +24,6 @@ export default function HeroBackground() {
             <stop offset="100%" stopColor="#36d8f4" stopOpacity=".3" />
           </linearGradient>
         </defs>
-
         <path
           className={styles["hero-bg-wave"]}
           stroke="url(#hero-bg-blue)"
@@ -42,81 +41,71 @@ export default function HeroBackground() {
         />
       </svg>
 
-      {/* Floating code editor */}
       <div
-        className={`${styles["hero-bg-float"]} absolute left-3 top-4 w-[130px] -rotate-6 rounded-xl border border-blue-400/30 bg-blue-950/60 p-3 shadow-2xl backdrop-blur-xl sm:left-[4%] sm:top-[18%] sm:w-[175px] sm:rounded-2xl sm:p-4 lg:left-[6%] lg:top-[20%] lg:w-[205px]`}
+        className={`${styles["hero-bg-float"]} absolute left-3 top-4 w-[155px] -rotate-6 sm:left-[4%] sm:top-[14%] sm:w-[210px] lg:left-[6%] lg:top-[5%] lg:w-[210px]`}
       >
-        <div className="flex items-center gap-1.5 border-b border-white/10 pb-2 sm:pb-3">
-          <span className="h-1.5 w-1.5 rounded-full bg-red-400" />
-          <span className="h-1.5 w-1.5 rounded-full bg-yellow-300" />
-          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-          <div className="ml-1 h-1 w-8 rounded-full bg-blue-300/40 sm:ml-2 sm:w-12" />
-        </div>
-        <div className="mt-3 space-y-2 sm:mt-4 sm:space-y-2.5">
-          <div className="h-1 w-[38%] rounded-full bg-cyan-300/90" />
-          <div className="h-1 w-[78%] rounded-full bg-blue-400/90" />
-          <div className="h-1 w-[60%] rounded-full bg-violet-400/90" />
-          <div className="h-1 w-[92%] rounded-full bg-blue-300/80" />
-          <div className="h-1 w-[50%] rounded-full bg-cyan-300/80" />
-        </div>
+        <Image
+          src="/images/hero-shield.png"
+          alt=""
+          width={370}
+          height={335}
+          className="h-auto w-full object-contain"
+          unoptimized
+        />
       </div>
 
-      {/* Learning card */}
       <div
-        className={`${styles["hero-bg-float"]} ${styles["hero-bg-delay-2"]} absolute right-3 top-6 flex rotate-6 items-center gap-2 rounded-xl border border-violet-300/25 bg-indigo-950/60 p-3 shadow-xl backdrop-blur-xl sm:right-[5%] sm:top-[17%] sm:gap-3 sm:rounded-2xl sm:p-4 lg:right-[12%]`}
+        className={`${styles["hero-bg-float"]} ${styles["hero-bg-delay-2"]} absolute right-3 top-6 w-[155px] rotate-3 sm:right-[5%] sm:top-[12%] sm:w-[210px] lg:right-[8%] lg:top-[5%] lg:w-[210px]`}
       >
-        <div className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-violet-400/15 sm:h-11 sm:w-11 sm:rounded-xl">
-          <svg
-            viewBox="0 0 48 48"
-            className="h-7 w-7 fill-none stroke-violet-200 sm:h-8 sm:w-8"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M4 17.5 24 7l20 10.5L24 28 4 17.5Z" />
-            <path d="M12 22v10c7 6 17 6 24 0V22M43 18v12" />
-            <circle cx="43" cy="33" r="2.5" />
-          </svg>
-        </div>
-        <div className="space-y-2">
-          <div className="h-1 w-12 rounded-full bg-blue-300 sm:w-16" />
-          <div className="h-1 w-9 rounded-full bg-indigo-300/70 sm:w-11" />
-        </div>
+        <Image
+          src="/images/hero-robot.png"
+          alt=""
+          width={355}
+          height={335}
+          className="h-auto w-full object-contain"
+          unoptimized
+        />
       </div>
 
-      {/* Community card */}
       <div
-        className={`${styles["hero-bg-float"]} ${styles["hero-bg-delay-4"]} absolute bottom-6 right-3 flex -rotate-3 items-center gap-2 rounded-xl border border-blue-300/25 bg-blue-950/60 p-3 shadow-xl backdrop-blur-xl sm:bottom-[20%] sm:right-[4%] sm:gap-3 sm:rounded-2xl sm:p-4 lg:bottom-[24%] lg:right-[7%]`}
+        className={`${styles["hero-bg-float"]} ${styles["hero-bg-delay-4"]} absolute right-[2%] bottom-8 w-[90px] sm:right-[4%] sm:bottom-[12%] sm:w-[145px] lg:right-[6%] lg:bottom-[4%] lg:w-[180px]`}
       >
-        <div className="relative h-9 w-10 shrink-0 sm:h-10 sm:w-11">
-          <span className="absolute bottom-0 left-0 h-4 w-4 rounded-t-full bg-blue-400/80" />
-          <span className="absolute bottom-0 left-3 h-5 w-4 rounded-t-full bg-blue-300" />
-          <span className="absolute bottom-0 right-0 h-4 w-4 rounded-t-full bg-blue-400/80" />
-          <span className="absolute left-1 top-1 h-2.5 w-2.5 rounded-full bg-blue-300" />
-          <span className="absolute left-4 top-0 h-3 w-3 rounded-full bg-blue-200" />
-          <span className="absolute right-1 top-1 h-2.5 w-2.5 rounded-full bg-blue-300" />
-        </div>
-        <div className="space-y-2">
-          <div className="h-1 w-12 rounded-full bg-blue-300 sm:w-16" />
-          <div className="h-1 w-9 rounded-full bg-blue-400/60 sm:w-11" />
-        </div>
+        <Image
+          src="/images/hero-chip.png"
+          alt=""
+          width={295}
+          height={335}
+          className="h-auto w-full object-contain"
+          unoptimized
+        />
       </div>
 
-      {/* Event card */}
       <div
-        className={`${styles["hero-bg-float"]} ${styles["hero-bg-delay-1"]} absolute bottom-8 left-3 flex -rotate-3 items-center gap-2 rounded-xl border border-cyan-300/25 bg-blue-950/60 p-2.5 shadow-xl backdrop-blur-xl sm:bottom-[16%] sm:left-[10%] sm:gap-3 sm:rounded-2xl sm:p-3 lg:left-[14%]`}
+        className={`${styles["hero-bg-float"]} ${styles["hero-bg-delay-1"]} absolute bottom-8 left-[2%] w-[90px] sm:bottom-[12%] sm:left-[4%] sm:w-[145px] lg:bottom-[4%] lg:left-[6%] lg:w-[180px]`}
       >
-        <div className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-cyan-300/10 text-xl text-cyan-200 sm:h-9 sm:w-9 sm:rounded-xl sm:text-2xl">
-          ↗
-        </div>
-        <div className="space-y-2">
-          <div className="h-1 w-12 rounded-full bg-cyan-200/90 sm:w-16" />
-          <div className="h-1 w-9 rounded-full bg-blue-400/70 sm:w-10" />
-        </div>
-        <span className="h-4 w-7 rounded border border-cyan-200/30 sm:w-9" />
+        <Image
+          src="/images/hero-hackathon.png"
+          alt=""
+          width={420}
+          height={340}
+          className="h-auto w-full object-contain"
+          unoptimized
+        />
       </div>
 
-      {/* Glowing particles */}
+      <div
+        className={`${styles["hero-bg-float"]} ${styles["hero-bg-delay-2"]} absolute bottom-8 left-[calc(50%-45px)] w-[90px] sm:bottom-[12%] sm:left-[calc(50%-72.5px)] sm:w-[145px] lg:bottom-[4%] lg:left-[calc(50%-90px)] lg:w-[180px]`}
+      >
+        <Image
+          src="/images/hero-laptop.png"
+          alt=""
+          width={410}
+          height={340}
+          className="h-auto w-full object-contain"
+          unoptimized
+        />
+      </div>
+
       <span
         className={`${styles["hero-bg-pulse"]} absolute left-[27%] top-[37%] h-1.5 w-1.5 rounded-full bg-blue-400 shadow-[0_0_20px_#3987ff] sm:h-2 sm:w-2`}
       />
@@ -125,10 +114,6 @@ export default function HeroBackground() {
       />
       <span
         className={`${styles["hero-bg-pulse"]} absolute bottom-[28%] right-[30%] h-1.5 w-1.5 rounded-full bg-violet-400 shadow-[0_0_20px_#8b68ff] sm:h-2 sm:w-2`}
-      />
-      <span className="absolute left-[17%] top-[28%] h-1.5 w-1.5 rounded-sm bg-blue-500 sm:h-2 sm:w-2" />
-      <span
-        className={`${styles["hero-bg-pulse"]} absolute bottom-[35%] right-[17%] h-1.5 w-1.5 rounded-sm bg-cyan-400 sm:h-2 sm:w-2`}
       />
     </div>
   );
