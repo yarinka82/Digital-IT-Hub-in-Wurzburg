@@ -27,6 +27,7 @@ export const founders: Founder[] = [
       "M.Sc. Künstliche Intelligenz | Ingenieur für KI- und LLM-Systeme",
     description:
       "Spezialisiert auf Künstliche Intelligenz, Large Language Models und die Entwicklung von KI-Systemen.",
+    link: "https://www.linkedin.com/in/illiar?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     fotoUrl: "/images/founderPhotos/Illia.jpeg",
   },
   {
