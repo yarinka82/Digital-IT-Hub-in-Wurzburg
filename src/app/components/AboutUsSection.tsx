@@ -15,7 +15,7 @@ export default function AboutUs() {
         Intelligenz und Robotik, DevOps, FPV-Engineering, Cybersicherheit,
         Projektmanagement sowie Community-Management.
       </p>
-      <ul className="grid grid-cols-[repeat(auto-fit,200px)] justify-center gap-12">
+      <ul className="grid grid-cols-1 justify-items-center gap-12 sm:grid-cols-2 lg:grid-cols-4">
         {founders.map((founder) => (
           <FounderCard key={founder.id} founder={founder} />
         ))}
