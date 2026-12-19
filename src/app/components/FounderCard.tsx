@@ -28,9 +28,8 @@ export default function FounderCard({
           style={{ objectPosition: founder.fotoObjectPosition ?? "center 50%" }}
         />
       )}
-      <div className="text-center h-8/10 flex flex-col gap-3 justify-between">
-        <p className="wrap-anywhere text-gray-950 font-bold">{founder.title}</p>
-        <p className="text-amber-400">{founder.position}</p>
+      <div className="text-center flex flex-col gap-3 justify-between">
+        <h4 className="wrap-anywhere">{founder.title}</h4>
         <div className="flex justify-center">
           {founder.link ? (
             <Link
