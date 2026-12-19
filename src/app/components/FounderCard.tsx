@@ -12,7 +12,7 @@ export default function FounderCard({
   className?: string;
 }) {
   const cardStyles = twMerge(
-    "flex flex-col gap-3 h-full w-58 justify-between relative bg-white rounded-xl p-6",
+    "flex flex-col gap-3 h-full w-58 justify-between relative bg-[#111] rounded-xl p-6",
     className,
   );
 
