@@ -37,7 +37,7 @@ export default function FounderCard({
               alt={founder.title}
               width={96}
               height={96}
-              className="block h-32 w-32 self-center rounded-full object-cover sm:shrink-0"
+              className="block h-30 w-30 self-center rounded-full object-cover ring-2 ring-sky-100/70 shadow-[0_0_10px_rgba(186,230,253,0.65),0_0_24px_rgba(96,165,250,0.4)] sm:shrink-0"
               style={{
                 objectPosition: founder.fotoObjectPosition ?? "center 50%",
               }}
