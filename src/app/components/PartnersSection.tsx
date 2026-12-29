@@ -1,47 +1,7 @@
 import Image from "next/image";
+import Link from "next/link";
+import { logos } from "@/data/partnersLogos";
 
-const logos = [
-  {
-    src: "/logos/cairo-thws.jpg",
-    alt: "cairo-thws",
-  },
-  {
-    src: "/logos/cmyk.jpg",
-    alt: "cmyk",
-  },
-  {
-    src: "/logos/dakk.jpg",
-    alt: "dakk",
-  },
-  {
-    src: "/logos/duwei.png",
-    alt: "duwei",
-  },
-  {
-    src: "/logos/efre.png",
-    alt: "efre",
-  },
-  {
-    src: "/logos/hyko.png",
-    alt: "hyko",
-  },
-  {
-    src: "/logos/it-cluster.svg",
-    alt: "it-cluster",
-  },
-  {
-    src: "/logos/techin.svg",
-    alt: "techin",
-  },
-  {
-    src: "/logos/uni-wurzburg.jpg",
-    alt: "uniwersitat wurzburg",
-  },
-  {
-    src: "/logos/visarsoft.svg",
-    alt: "visarsoft",
-  },
-];
 export default function Partners() {
   return (
     <section className="bg-white" aria-labelledby="logos-heading">
@@ -51,17 +11,22 @@ export default function Partners() {
       <div className="mx-auto max-w-6xl px-4 bg-white">
         <ul className="flex flex-wrap items-center justify-center gap-x-10 gap-y-8">
           {logos.map((logo) => (
-            <li
-              key={logo.src}
-              className="relative mx-auto h-12 w-32 sm:h-14 sm:w-36"
-            >
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                fill
-                sizes="(min-width: 640px) 144px, 128px"
-                className="object-contain"
-              />
+            <li key={logo.src} className="mx-auto h-12 w-32 sm:h-14 sm:w-36">
+              <Link
+                href={logo.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative block h-full w-full transition duration-300 ease-in-out hover:scale-130 active:scale-130 focus-visible:scale-130
+                focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gray-400"
+              >
+                <Image
+                  src={logo.src}
+                  alt={logo.alt}
+                  fill
+                  sizes="(min-width: 640px) 144px, 128px"
+                  className="object-contain"
+                />
+              </Link>
             </li>
           ))}
         </ul>
